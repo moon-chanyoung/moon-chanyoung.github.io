@@ -2,13 +2,6 @@
 # `links` is optional: a list of {label, url}.
 self: "Chanyoung Moon"
 papers:
-  - id: "U.1"
-    venue_short: "ISCA 2027"
-    badges: ["Under Review", "First Author"]
-    title: "Towards Human Embodiment: An Open-Source Simulation Framework for Embodiment Engine Research"
-    authors: ["Chanyoung Moon", "Noah Scott", "Qianliang Wu", "Richa Rai", "Arun Jayaraman", "Katherine Strausser", "Ming Liu", "Jason Clemons", "Karthikeyan Sankaralingam"]
-    venue: "Under review at the ACM/IEEE International Symposium on Computer Architecture (ISCA), 2027"
-    summary: "EmbodiSim, a closed-loop simulator for BCI/exoskeleton systems. It shows that balance control tolerates only 10 ms of added delay, while intent decoding tolerates 400 ms."
   - id: "C.1"
     venue_short: "ASPLOS 2027"
     badges: ["Conference", "First Author"]

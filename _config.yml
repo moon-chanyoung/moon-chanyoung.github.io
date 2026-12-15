@@ -33,6 +33,7 @@ social:
   links:
     - "https://github.com/moon-chanyoung"
     - "https://www.linkedin.com/in/chanyoung-moon-9b0098337/"
+    - "https://scholar.google.com/citations?user=R-dSuaUAAAAJ&hl=en"
 
 # Site settings
 breadcrumbs              : false
@@ -43,6 +44,9 @@ comments:
   provider               : false
 atom_feed:
   hide                   : true
+
+# Google Search Console ownership (keep, removing it drops verification)
+google_site_verification : "lqmuoyJHHtIi9-GKCRKP7FsQXuxplAXSIzztRxbmZrU"
 
 # Analytics
 analytics:

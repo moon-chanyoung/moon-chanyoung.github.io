@@ -9,5 +9,5 @@ areas:
     text: "Finding what limits a workload, on H100 and in cycle-level simulation, from shared-memory bank conflicts to host-memory capacity for the KV cache in agentic LLM serving."
     tags: ["CUDA", "Nsight Compute", "LLM serving"]
   - title: "Real-Time System Co-design"
-    text: "Simulation-first design of closed-loop neural-machine interfaces: EmbodiSim shows that balance control tolerates only 10 ms of delay, while intent decoding tolerates 400 ms."
+    text: "Simulation-first design of closed-loop neural-machine interfaces, with a focus on how much latency and power each control loop can afford."
     tags: ["BCI", "System simulation", "Latency budgets"]
